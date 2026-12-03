@@ -4,7 +4,7 @@ A terminal UI for [beads](https://github.com/gastownhall/beads) - keyboard-drive
 
 ![bt list and detail view](docs/screenshots/01-list-detail.webp)
 
-> **Alpha.** v0.1.0 is the first public cut. Active development; APIs, keybindings, and on-disk formats may change before v1.0.
+> **bt is no longer in active development.** I'm building its successor, **se**: a terminal command center over beads that shows the work in motion across your projects and machines, with a stable JSON CLI for agents. It isn't public yet; watch this repo for the announcement. The current releases keep working, but new features go into se.
 
 ## What is bt
 
