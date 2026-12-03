@@ -229,4 +229,5 @@ Copyright (c) 2026 Sean Martin Smith
 - [Jeffrey Emanuel](https://github.com/Dicklesworthstone) for building beads_viewer - the TUI architecture and graph algorithms this project is built on
 - [Steve Yegge](https://github.com/steveyegge) for beads
 - [Perles](https://github.com/zjrosen/perles) by Zach Rosen, the source for bt's adapted BQL parser (`pkg/bql/`, MIT)
+- [btop](https://github.com/aristocratos/btop) by Aristocratos, the source of bt's 41 vendored themes (`pkg/ui/themes/btop/`, Apache-2.0)
 - [Charm](https://charm.sh) for the terminal UI ecosystem
